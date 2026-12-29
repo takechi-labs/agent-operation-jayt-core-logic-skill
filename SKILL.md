@@ -2,7 +2,7 @@
 name: agent-operation-jayt-core-logic-skill
 description: "文脈: AIエージェントの動かし方。種類: 中核判断。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "2.120.0"
+  skill-version: "2.121.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "9.0.0"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -42,6 +42,7 @@ metadata:
 | ツールの許可 | 指示者が、ツールを使うたびに出る確認を減らしたいとき、バイパスと許可ルールのどちらを使い、許可ルールをどこにどう書き、どの権限モードで使い、そのモードにどう切り替えてもらうか | [tool-permission.md](references/tool-permission.md) | — | — |
 | コンテキストの内訳 | コンテキストに何がどれだけ入っているかを見る・聞かれたとき、どこで見て、スキルとメモリファイルの欄をどう読むか | [context-breakdown.md](references/context-breakdown.md) | — | — |
 | プロジェクトの指示のファイル | `AGENTS.md` で指示を書いているプロジェクトに `CLAUDE.md` か `CLAUDE.local.md` を足すとき、`AGENTS.md` が読まれなくなるのをどう防ぐか | [project-instructions-file.md](references/project-instructions-file.md) | `context-breakdown.md` | — |
+| 値の出し方 | パスワード・トークン・番号などの値が入っている、または入っているかもしれないファイル・ページ・データを読むとき、ツールの出力・チャット・ログに値を出さないために、何を伏せ、何を確かめてから出すか | [value-output.md](references/value-output.md) | — | — |
 | gitとGitHub | commit・push・clone・リポジトリの操作をするとき、AIエージェントがどこまで行い、どのアカウントと認証でつなぎ、pushの結果をどう伝えるか | [git-github.md](references/git-github.md) | — | — |
 
 # このスキルの設計上の決まりごと
